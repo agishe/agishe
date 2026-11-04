@@ -3,7 +3,7 @@
 ## I'm Maria Kadyrova.
 
 ### I'm a Frontend-developer from Moscow.
-### I'm looking forward to create a web-site for YOU!
+### Also I'm a QA, 1C-developer and 1C-analyst.
 
 <br />
 
