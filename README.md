@@ -44,7 +44,6 @@
 [<img align="space-between" height="30" alt="Figma" src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" />]()
 [<img align="space-between" height="30" alt="WordPress" src="https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white" />]()
 ![1C](https://img.shields.io/badge/1C-Enterprise-yellow)
-[![GitRanks](https://gitranks.com/badge/builder/arkuznetsov)](https://gitranks.com/profile/arkuznetsov)
 
 <br />
 
